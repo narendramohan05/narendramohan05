@@ -3,7 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1200&color=E6EDF3&center=true&vCenter=true&width=640&lines=%3E+Narendra+Mohan;%3E+Software+Engineer+in+Progress;%3E+Code+%E2%80%A2+Learn+%E2%80%A2+Build" alt="Narendra Mohan"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1200&color=E6EDF3&center=true&vCenter=true&width=640&lines=%3E+Narendra+Mohan;%3E+Software+Engineer+in+Progress;%3E+Code+%E2%80%A2+Learn+%E2%80%A2+Build"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=640&lines=%3E+Narendra+Mohan;%3E+Software+Engineer+in+Progress;%3E+Code+%E2%80%A2+Learn+%E2%80%A2+Build"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=640&lines=%3E+Narendra+Mohan;%3E+Software+Engineer+in+Progress;%3E+Code+%E2%80%A2+Learn+%E2%80%A2+Build" alt="Narendra Mohan"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -51,16 +55,32 @@ narendra:
 ### `problem_solving & metrics`
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Narendramohan05?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Narendramohan05?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Narendramohan05?theme=light&font=JetBrains%20Mono&ext=heatmap"/>
+    <img src="https://leetcard.jacoblin.cool/Narendramohan05?theme=light&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=narendramohan05&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3&border_color=30363d&border_radius=8" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narendramohan05&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3&border_color=30363d&border_radius=8" alt="Top Languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=narendramohan05&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3&border_color=30363d&border_radius=8"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=narendramohan05&show_icons=true&bg_color=ffffff&title_color=0969da&icon_color=1a7f37&text_color=1f2328&border_color=d0d7de&border_radius=8"/>
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=narendramohan05&show_icons=true&bg_color=ffffff&title_color=0969da&icon_color=1a7f37&text_color=1f2328&border_color=d0d7de&border_radius=8" alt="GitHub Stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=narendramohan05&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3&border_color=30363d&border_radius=8"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=narendramohan05&layout=compact&bg_color=ffffff&title_color=0969da&text_color=1f2328&border_color=d0d7de&border_radius=8"/>
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narendramohan05&layout=compact&bg_color=ffffff&title_color=0969da&text_color=1f2328&border_color=d0d7de&border_radius=8" alt="Top Languages"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=narendramohan05&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8" alt="GitHub Streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=narendramohan05&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=8"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=narendramohan05&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=1A7F37&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&border_radius=8"/>
+    <img src="https://streak-stats.demolab.com/?user=narendramohan05&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=0969DA&fire=1A7F37&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76&border_radius=8" alt="GitHub Streak"/>
+  </picture>
 </p>
 
 ---
@@ -68,7 +88,11 @@ narendra:
 ### `activity`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/narendramohan05/narendramohan05/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/narendramohan05/narendramohan05/output/pacman-contribution-graph-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/narendramohan05/narendramohan05/output/pacman-contribution-graph.svg"/>
+    <img src="https://raw.githubusercontent.com/narendramohan05/narendramohan05/output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph"/>
+  </picture>
 </p>
 
 ---
