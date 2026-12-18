@@ -1,8 +1,5 @@
-<h1 align="center">👾 Narendra Mohan</h1>
-
 <p align="center">
-  <strong>Software Engineer in Progress</strong><br/>
-  <em>Code • Learn • Build</em>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Narendra+Mohan;Software+Engineer+in+Progress;Code+%E2%80%A2+Learn+%E2%80%A2+Build" alt="Typing SVG"/>
 </p>
 
 <p align="center">
