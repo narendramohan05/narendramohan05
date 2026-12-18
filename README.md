@@ -111,4 +111,26 @@ narendra:
       <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Fnarendramohan05%2Fstats&query=%24.tactics.highest.rating&label=Puzzles&style=flat-square&color=E3B341&labelColor=161B22&logo=chessdotcom&logoColor=white" alt="Chess.com Puzzles Rating"/>
     </a>
   </p>
+  <div align="center">
+    <table>
+      <tr>
+        <td align="center" valign="middle">
+          <a href="https://www.chess.com/member/narendramohan05">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="assets/chess_card_dark.svg"/>
+              <source media="(prefers-color-scheme: light)" srcset="assets/chess_card_light.svg"/>
+              <img src="assets/chess_card_light.svg" width="430" alt="Chess.com Profile Stats"/>
+            </picture>
+          </a>
+        </td>
+        <td align="center" valign="middle">
+          <!-- CHESS_LATEST_WIN_START -->
+      <a href="https://www.chess.com/game/live/190041027894">
+        <img src="assets/latest_rapid_win.gif" width="320" alt="Latest Rapid Win vs GMIPierrot"/>
+      </a>
+      <!-- CHESS_LATEST_WIN_END -->
+        </td>
+      </tr>
+    </table>
+  </div>
 </details>

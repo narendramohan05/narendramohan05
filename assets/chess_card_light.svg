@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="390" viewBox="0 0 460 390" fill="none">
+  <rect x="0.5" y="0.5" width="459" height="389" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="28" height="28" rx="6" fill="#1A7F37"/>
+    <path d="M14 5.5c-1.8 0-3.2 1.4-3.2 3.1 0 1 .5 1.9 1.2 2.4l-2.3 1.5c0 .7.2 1.2.6 1.6-.2.9-.7 3.1-3.3 5-.6.5-1 1.2-1.2 2.1v1.3h16.4v-1.3c-.2-.9-.6-1.6-1.2-2.1-2.6-1.9-3.1-4.1-3.3-5 .4-.4.6-.9.6-1.6l-2.3-1.5c.7-.5 1.2-1.4 1.2-2.4 0-1.7-1.4-3.1-3.2-3.1z" fill="#FFFFFF"/>
+    <text x="38" y="13" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700">Chess.com Profile</text>
+    <text x="38" y="28" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11">@Narendramohan05</text>
+    <rect x="336" y="4" width="76" height="20" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="348" cy="14" r="3.5" fill="#1A7F37"/>
+    <text x="357" y="18" fill="#1F2328" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" font-weight="600">ONLINE</text>
+  </g>
+
+  <!-- 2x2 Rating Grid -->
+  <g transform="translate(24, 72)">
+    <!-- Rapid -->
+    <rect x="0" y="0" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text x="14" y="22" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">RAPID</text>
+    <text x="184" y="22" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 803</text>
+    <text x="14" y="52" fill="#1A7F37" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">779</text>
+    <text x="184" y="52" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">340W-275L</text>
+
+    <!-- Blitz -->
+    <rect x="214" y="0" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text x="228" y="22" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">BLITZ</text>
+    <text x="398" y="22" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 647</text>
+    <text x="228" y="52" fill="#0969DA" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">636</text>
+    <text x="398" y="52" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">319W-274L</text>
+
+    <!-- Bullet -->
+    <rect x="0" y="90" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text x="14" y="112" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">BULLET</text>
+    <text x="184" y="112" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 516</text>
+    <text x="14" y="142" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">515</text>
+    <text x="184" y="142" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">133W-110L</text>
+
+    <!-- Puzzles -->
+    <rect x="214" y="90" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text x="228" y="112" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">PUZZLES</text>
+    <text x="398" y="112" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Tactics</text>
+    <text x="228" y="142" fill="#9A6700" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">1544</text>
+    <text x="398" y="142" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Highest</text>
+  </g>
+
+  <!-- Overall Record Bar -->
+  <g transform="translate(24, 258)">
+    <text x="0" y="0" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">All-Time Record (1508 games)</text>
+    <text x="412" y="0" text-anchor="end" fill="#1A7F37" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700">52.5% Win Rate</text>
+    <clipPath id="barClip"><rect x="0" y="10" width="412" height="10" rx="5"/></clipPath>
+    <g clip-path="url(#barClip)">
+      <rect x="0" y="10" width="216" height="10" fill="#1A7F37"/>
+      <rect x="216" y="10" width="16" height="10" fill="#656D76"/>
+      <rect x="232" y="10" width="184" height="10" fill="#CF222E"/>
+    </g>
+    <text x="0" y="36" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">792 Wins • 57 Draws • 659 Losses</text>
+  </g>
+
+  <!-- Latest Rapid Win Spotlight -->
+  <g transform="translate(24, 310)">
+    <rect x="0" y="0" width="412" height="58" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <rect x="12" y="11" width="118" height="16" rx="4" fill="#1A7F37"/>
+    <text x="71" y="22.5" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" font-weight="700">LATEST RAPID WIN</text>
+    <text x="138" y="23" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">vs GMIPierrot (740)</text>
+    <text x="12" y="44" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">As White • Resignation • 11 moves • Dec 18, 2026</text>
+  </g>
+</svg>
