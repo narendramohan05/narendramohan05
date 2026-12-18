@@ -1,68 +1,58 @@
-<h1 align="center">Narendra Mohan</h1>
-
-<h3 align="center">Software Engineer in Progress</h3>
+<h1 align="center">👾 Narendra Mohan</h1>
 
 <p align="center">
-  <i>Code • Learn • Build</i>
+  <strong>Software Engineer in Progress</strong><br/>
+  <em>Code • Learn • Build</em>
 </p>
-
----
 
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Banner">
-</p>
-
----
-
-## About Me
-
-I'm an aspiring software developer who enjoys turning ideas into practical applications. My current focus is Java, Data Structures & Algorithms, and Data Engineering.
- I'm continuously learning, building projects, and improving my problem-solving skills.
-## Tech Stack
-
-<p align="left">
-  <img src="assets/icons/java.svg" width="42" alt="Java"/>
-  <img src="assets/icons/python.svg" width="42" alt="Python"/>
-  <img src="assets/icons/git.svg" width="42" alt="Git"/>
-  <img src="assets/icons/github.svg" width="42" alt="GitHub"/>
-  <img src="assets/icons/vscode.svg" width="42" alt="VS Code"/>
-</p>
-<h2 align="center">🌐 Internet Presence</h2>
-
-<p align="center">
-  <a href="https://github.com/narendramohan05">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://monkeytype.com/profile/narendramohan">
-  <img src="https://img.shields.io/badge/Monkeytype-E2B714?style=for-the-badge" />
-</a>
-
   <a href="https://www.linkedin.com/in/k-narendra-mohan-02b758314/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-
-  <a href="https://leetcode.com/u/Narendramohan05/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-
-  <a href="https://www.chess.com/member/narendramohan05">
-    <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
-  </a>
-
-  <a href="mailto:k.narendra.mohan05@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="https://www.chess.com/member/Narendramohan05">
+    <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/narendramohan05/narendramohan05/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph">
+  <img src="assets/banner.gif" width="100%" alt="Banner"/>
 </p>
 
-<h2 align="center">🏆 LeetCode Stats</h2>
+---
+
+## 🕹️ About Me & Current Quest
+
+I'm an aspiring software developer who enjoys turning ideas into practical applications and leveling up my problem-solving skills every day.
+
+- 🎯 **Current Quest:** Preparing for **placements & internships**
+- 🧩 **Daily Grind:** Solving **DSA** problems on **LeetCode**
+- 📚 **Core Focus:** Java, Python, C, and SQL
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img
-    src="https://leetcard.jacoblin.cool/Narendramohan05?theme=dark&font=Nunito&ext=heatmap"
-    alt="LeetCode Stats"
-  />
+  <img src="https://skillicons.dev/icons?i=java,python,c,mysql,git,github,vscode&theme=dark" alt="Tech Stack: Java, Python, C, SQL, Git, GitHub, VS Code"/>
+</p>
+
+---
+
+## 👾 Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/narendramohan05/narendramohan05/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph"/>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=narendramohan05&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=narendramohan05&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=narendramohan05&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak"/>
 </p>
