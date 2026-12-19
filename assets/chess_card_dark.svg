@@ -18,15 +18,15 @@
     <rect x="0" y="0" width="198" height="78" rx="8" fill="#161B22" stroke="#30363D"/>
     <text x="14" y="22" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">RAPID</text>
     <text x="184" y="22" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 803</text>
-    <text x="14" y="52" fill="#3FB950" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">789</text>
-    <text x="184" y="52" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">343W-275L</text>
+    <text x="14" y="52" fill="#3FB950" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">798</text>
+    <text x="184" y="52" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">344W-275L</text>
 
     <!-- Blitz -->
     <rect x="214" y="0" width="198" height="78" rx="8" fill="#161B22" stroke="#30363D"/>
     <text x="228" y="22" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">BLITZ</text>
     <text x="398" y="22" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 647</text>
-    <text x="228" y="52" fill="#58A6FF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">636</text>
-    <text x="398" y="52" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">319W-274L</text>
+    <text x="228" y="52" fill="#58A6FF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">645</text>
+    <text x="398" y="52" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">324W-278L</text>
 
     <!-- Bullet -->
     <rect x="0" y="90" width="198" height="78" rx="8" fill="#161B22" stroke="#30363D"/>
@@ -45,7 +45,7 @@
 
   <!-- Overall Record Bar -->
   <g transform="translate(24, 258)">
-    <text x="0" y="0" fill="#E6EDF3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">All-Time Record (1512 games)</text>
+    <text x="0" y="0" fill="#E6EDF3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">All-Time Record (1524 games)</text>
     <text x="412" y="0" text-anchor="end" fill="#3FB950" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700">52.6% Win Rate</text>
     <clipPath id="barClip"><rect x="0" y="10" width="412" height="10" rx="5"/></clipPath>
     <g clip-path="url(#barClip)">
@@ -53,7 +53,7 @@
       <rect x="217" y="10" width="16" height="10" fill="#8B949E"/>
       <rect x="233" y="10" width="183" height="10" fill="#F85149"/>
     </g>
-    <text x="0" y="36" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">796 Wins • 57 Draws • 659 Losses</text>
+    <text x="0" y="36" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">802 Wins • 59 Draws • 663 Losses</text>
   </g>
 
   <!-- Latest Rapid Win Spotlight -->
@@ -61,7 +61,7 @@
     <rect x="0" y="0" width="412" height="58" rx="8" fill="#161B22" stroke="#30363D"/>
     <rect x="12" y="11" width="118" height="16" rx="4" fill="#3FB950"/>
     <text x="71" y="22.5" text-anchor="middle" fill="#0D1117" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="9.5" font-weight="700">LATEST RAPID WIN</text>
-    <text x="138" y="23" fill="#E6EDF3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">vs Velocity1555 (838)</text>
-    <text x="12" y="44" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">As White • Checkmate • 54 moves • Dec 19, 2026</text>
+    <text x="138" y="23" fill="#E6EDF3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">vs JaVoHiR1412 (792)</text>
+    <text x="12" y="44" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">As Black • Resignation • 18 moves • Dec 19, 2026</text>
   </g>
 </svg>
