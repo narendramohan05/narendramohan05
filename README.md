@@ -125,8 +125,8 @@ narendra:
         </td>
         <td align="center" valign="middle">
           <!-- CHESS_LATEST_WIN_START -->
-      <a href="https://www.chess.com/game/live/190127302406">
-        <img src="assets/latest_rapid_win.gif" width="320" alt="Latest Rapid Win vs JaVoHiR1412"/>
+      <a href="https://www.chess.com/game/live/190202036938">
+        <img src="assets/latest_rapid_win.gif" width="320" alt="Latest Rapid Win vs nayan7a19"/>
       </a>
       <!-- CHESS_LATEST_WIN_END -->
         </td>
