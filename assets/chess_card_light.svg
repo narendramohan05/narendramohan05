@@ -25,15 +25,15 @@
     <rect x="214" y="0" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
     <text x="228" y="22" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">BLITZ</text>
     <text x="398" y="22" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 655</text>
-    <text x="228" y="52" fill="#0969DA" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">632</text>
-    <text x="398" y="52" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">333W-289L</text>
+    <text x="228" y="52" fill="#0969DA" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">641</text>
+    <text x="398" y="52" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">335W-290L</text>
 
     <!-- Bullet -->
     <rect x="0" y="90" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
     <text x="14" y="112" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">BULLET</text>
     <text x="184" y="112" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 531</text>
-    <text x="14" y="142" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">515</text>
-    <text x="184" y="142" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">142W-119L</text>
+    <text x="14" y="142" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">507</text>
+    <text x="184" y="142" text-anchor="end" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">142W-120L</text>
 
     <!-- Puzzles -->
     <rect x="214" y="90" width="198" height="78" rx="8" fill="#F6F8FA" stroke="#D0D7DE"/>
@@ -45,7 +45,7 @@
 
   <!-- Overall Record Bar -->
   <g transform="translate(24, 258)">
-    <text x="0" y="0" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">All-Time Record (1565 games)</text>
+    <text x="0" y="0" fill="#1F2328" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600">All-Time Record (1569 games)</text>
     <text x="412" y="0" text-anchor="end" fill="#1A7F37" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700">52.5% Win Rate</text>
     <clipPath id="barClip"><rect x="0" y="10" width="412" height="10" rx="5"/></clipPath>
     <g clip-path="url(#barClip)">
@@ -53,7 +53,7 @@
       <rect x="216" y="10" width="16" height="10" fill="#656D76"/>
       <rect x="232" y="10" width="184" height="10" fill="#CF222E"/>
     </g>
-    <text x="0" y="36" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">821 Wins • 60 Draws • 684 Losses</text>
+    <text x="0" y="36" fill="#656D76" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5">823 Wins • 60 Draws • 686 Losses</text>
   </g>
 
   <!-- Latest Rapid Win Spotlight -->
