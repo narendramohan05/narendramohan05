@@ -32,7 +32,7 @@
     <rect x="0" y="90" width="198" height="78" rx="8" fill="#161B22" stroke="#30363D"/>
     <text x="14" y="112" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="600">BULLET</text>
     <text x="184" y="112" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">Peak 547</text>
-    <text x="14" y="142" fill="#E6EDF3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">530</text>
+    <text x="14" y="142" fill="#E6EDF3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700">538</text>
     <text x="184" y="142" text-anchor="end" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">156W-131L</text>
 
     <!-- Puzzles -->
